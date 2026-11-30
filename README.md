@@ -15,5 +15,3 @@ Faculty of Economics and Business).
 ## Notes
 
 - All Aurora Hotels data are synthetic; no real guests or hotels are described.
-- The Google ADK notebook reads the `GROQ_API_KEY` from Colab Secrets. Never paste a key
-  into a notebook cell.
